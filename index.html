@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Patricia Doces · Doceria em Praia Grande</title>
+<meta name="description" content="Patricia Doces, doceria na Nova Mirim, Praia Grande. Veja os doces e faça seu pedido pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Albert+Sans:wght@400;500;700&family=Italianno&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--v:#10301f;--vd:#0a1f14;--vi:#7d1426;--r:#c8283c;--o:#d9b25a;--od:#7a5a14;--c:#fbf3e4;--t:#2a1a14;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:'Albert Sans',sans-serif;background:var(--c);color:var(--t);font-size:17px;line-height:1.55;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Bellefair',serif;font-weight:400;line-height:1.05}
+.wrap{padding:0 var(--m);max-width:1180px;margin:0 auto}
+section{padding:64px 0}
+.rot{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;margin-bottom:14px;display:block}
+.rot.ou{color:var(--o)}.rot.vi{color:var(--vi)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid var(--vd);background:var(--r);color:#fff;box-shadow:4px 4px 0 var(--vd);border-radius:4px}
+.btn.o{background:var(--o);color:var(--vd);border-color:var(--vd)}
+.btn.l{background:transparent;color:var(--c);border-color:var(--c);box-shadow:none}
+/* menu */
+.bar{background:var(--vd);color:var(--c);position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(217,178,90,.35)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:12px}
+.logo{font-family:'Italianno',cursive;font-size:2.2rem;color:var(--o);line-height:1;text-decoration:none}
+.bar .btn{min-height:42px;padding:0 16px;font-size:.92rem;box-shadow:none;border-color:var(--o)}
+/* topo */
+.topo{background:var(--v);color:var(--c);padding:0;overflow:hidden}
+.topo .grid{display:grid;grid-template-columns:minmax(0,1fr);}
+.topo .foto{order:-1;position:relative;aspect-ratio:4/3;background:var(--vd)}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:34px var(--m) 52px}
+.topo h1{font-size:clamp(2.6rem,11vw,4.6rem);margin-bottom:18px}
+.topo h1 em{font-style:normal;color:var(--o)}
+.topo p{max-width:30rem;color:#eadfc8;margin-bottom:26px}
+.topo .bt{display:flex;gap:12px;flex-wrap:wrap}
+.topo .btn{box-shadow:4px 4px 0 #000}
+.faixa{background:var(--o);color:var(--vd);padding:16px 0;font-weight:700;border-block:2px solid var(--vd)}
+.faixa .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:center;text-align:center;font-size:.98rem}
+.faixa b{font-family:'Bellefair',serif;font-size:1.5rem;font-weight:400;margin-right:6px}
+/* vitrine */
+.vit h2,.dep h2,.gal h2,.ped h2,.duv h2,.hor h2,.casa h2{font-size:clamp(2.2rem,8vw,3.4rem);margin-bottom:12px}
+.vit .sub{max-width:34rem;margin-bottom:34px}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+.card{background:#fff;border:2px solid var(--vd);box-shadow:6px 6px 0 var(--vi);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/5;overflow:hidden;background:var(--vd)}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .in{padding:20px 20px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:1.9rem;color:var(--vi)}
+.card p{flex:1}
+.card .btn{width:100%;margin-top:10px;box-shadow:none}
+/* casa */
+.casa{background:var(--vi);color:var(--c)}
+.casa .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+.casa .pic{aspect-ratio:3/4;border:2px solid var(--o);overflow:hidden}
+.casa .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.casa p{margin-bottom:14px;color:#f6e6dc;max-width:32rem}
+.casa .end{font-weight:700;color:var(--o)}
+.casa .btn{margin-top:10px}
+/* galeria */
+.gal{background:var(--vd);color:var(--c)}
+.gal .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+.gal .gr div{overflow:hidden;aspect-ratio:1/1;border:2px solid var(--o)}
+.gal .gr div:nth-child(1){grid-column:1/-1;aspect-ratio:4/3}
+.gal .gr img{width:100%;height:100%;object-fit:cover}
+/* depoimentos */
+.dep .lista{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:28px}
+.dep blockquote{background:var(--v);color:var(--c);padding:26px 24px;border-left:6px solid var(--o);font-size:1.05rem}
+.dep blockquote:nth-child(even){background:var(--vi)}
+.dep cite{display:block;margin-top:14px;font-style:normal;font-weight:700;color:var(--o);font-size:.92rem}
+.dep .est{color:var(--o);letter-spacing:.2em;margin-bottom:8px;font-size:1.1rem}
+/* pedido */
+.ped{background:var(--o)}
+.ped form{background:var(--c);border:2px solid var(--vd);box-shadow:6px 6px 0 var(--vd);padding:26px 22px;margin-top:24px;max-width:640px}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+.ped legend{font-family:'Bellefair',serif;font-size:1.6rem;margin-bottom:10px;padding:0}
+.ped label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 16px;border:2px solid var(--vd);background:#fff;font-weight:500}
+.ped label:has(input[type=checkbox]:checked){background:var(--v);color:var(--c);border-color:var(--v)}
+.ped label:has(:focus-visible){outline:3px solid var(--r);outline-offset:2px}
+.ped input[type=text]{border:2px solid var(--vd);padding:0 14px;margin:6px 0 16px;background:#fff;font-family:inherit;border-radius:0}
+.ped [data-msg]{background:#fff;border:2px dashed var(--vi);padding:14px;margin-bottom:18px;font-size:.98rem}
+.ped .btn{width:100%}
+/* dúvidas */
+.duv details{border-bottom:2px solid var(--vd);padding:6px 0}
+.duv summary{font-family:'Bellefair',serif;font-size:1.5rem}
+.duv details p{padding:0 0 18px;max-width:40rem}
+/* horário */
+.hor{background:var(--v);color:var(--c)}
+.hor .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.hor table{width:100%;border-collapse:collapse}
+.hor td{padding:12px 0;border-bottom:1px solid rgba(217,178,90,.4)}
+.hor td:last-child{text-align:right;font-weight:700;color:var(--o)}
+.hor .end{margin-bottom:18px}
+.rod{background:var(--vd);color:#cdbf9f;padding:30px 0 100px;text-align:center;font-size:.9rem}
+.rod .logo{display:block;margin-bottom:6px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;transform:translateY(170%);transition:transform .3s;box-shadow:4px 4px 0 var(--vd)}
+.fixo.on{transform:none}
+@media(min-width:900px){
+ :root{--m:40px}
+ .topo .grid{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:640px;align-items:stretch}
+ .topo .foto{order:2;aspect-ratio:auto}
+ .topo .tx{display:flex;flex-direction:column;justify-content:center;padding:60px var(--m) 60px max(var(--m),calc((100vw - 1180px)/2 + var(--m)))}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .cards .card:nth-child(4),.cards .card:nth-child(5){grid-column:span 1}
+ .casa .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+ .gal .gr{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .gal .gr div:nth-child(1){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+ .dep .lista{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hor .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="bar"><div class="wrap"><a class="logo" href="#">Patricia Doces</a>
+<a class="btn" data-btn data-botao-topo href="https://wa.me/5513981309492?text=Oi%2C%20Patricia%20Doces%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></header>
+
+<section class="topo" style="padding:0"><div class="grid">
+ <div class="foto"><img src="img/hero.jpg" alt="Guirlanda doce de Natal com morangos, brigadeiros e laço vermelho" width="1600" height="900" fetchpriority="high"></div>
+ <div class="tx">
+  <span class="rot ou" data-abre="0">Doceria · Nova Mirim, Praia Grande</span>
+  <h1 data-abre="1">Doces para a mesa do <em>Natal</em></h1>
+  <p data-abre="2">Guirlandas, bolos, tortas, pudim e docinhos da Patricia Doces. Escolha o que quer e peça pelo WhatsApp.</p>
+  <div class="bt" data-abre="3" data-cta-topo><a class="btn o" data-btn href="https://wa.me/5513981309492?text=Oi%2C%20Patricia%20Doces%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a class="btn l" data-btn href="#vitrine">Ver os doces</a></div>
+ </div></div></section>
+
+<div class="faixa"><div class="wrap"><span><b>4,6</b>nota no Google</span><span><b>745</b>avaliações de clientes</span><span>Delivery anunciado na fachada</span></div></div>
+
+<section class="vit" id="vitrine"><div class="wrap">
+ <span class="rot vi">Vitrine</span>
+ <h2>O que está na mesa</h2>
+ <p class="sub">Cinco dos doces da casa. Toque em pedir e a mensagem já sai pronta no WhatsApp; os valores a gente passa na conversa.</p>
+ <div class="cards">
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/guirlanda.jpg" alt="Guirlanda doce de Natal" loading="lazy" width="900" height="1125"></div><div class="in"><h3>Guirlanda doce de Natal</h3><p>Chantilly em argola com morangos, brigadeiros, barrinhas de chocolate e um laço vermelho.</p><a class="btn" data-btn href="https://wa.me/5513981309492?text=Oi%2C%20Patricia%20Doces%21%20Vim%20pelo%20site%20e%20quero%20pedir%20a%20guirlanda%20doce%20de%20Natal.%20Quais%20as%20op%C3%A7%C3%B5es%20e%20os%20valores%3F" target="_blank" rel="noopener">Pedir a guirlanda</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolo branco com nozes" loading="lazy" width="900" height="1125"></div><div class="in"><h3>Bolo branco com nozes</h3><p>Cobertura branca, nozes e passas por cima, e nozes em volta da base.</p><a class="btn" data-btn href="https://wa.me/5513981309492?text=Oi%2C%20Patricia%20Doces%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20bolo%20branco%20com%20nozes.%20Quais%20as%20op%C3%A7%C3%B5es%20e%20os%20valores%3F" target="_blank" rel="noopener">Pedir o bolo</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/pudim.jpg" alt="Pudim com calda de caramelo" loading="lazy" width="900" height="1125"></div><div class="in"><h3>Pudim com caramelo</h3><p>Em formato de anel, com a calda de caramelo brilhando por cima.</p><a class="btn" data-btn href="https://wa.me/5513981309492?text=Oi%2C%20Patricia%20Doces%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20pudim%20com%20caramelo.%20Quais%20as%20op%C3%A7%C3%B5es%20e%20os%20valores%3F" target="_blank" rel="noopener">Pedir o pudim</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/torta.jpg" alt="Torta de chocolate" loading="lazy" width="900" height="1125"></div><div class="in"><h3>Torta de chocolate</h3><p>Cobertura de chocolate com traços brancos desenhados por cima, em bandeja transparente.</p><a class="btn" data-btn href="https://wa.me/5513981309492?text=Oi%2C%20Patricia%20Doces%21%20Vim%20pelo%20site%20e%20quero%20pedir%20a%20torta%20de%20chocolate.%20Quais%20as%20op%C3%A7%C3%B5es%20e%20os%20valores%3F" target="_blank" rel="noopener">Pedir a torta</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/docinhos.jpg" alt="Caixas de docinhos" loading="lazy" width="900" height="1125"></div><div class="in"><h3>Caixas de docinhos</h3><p>Docinhos arrumados em caixas, prontos para festa e para presente.</p><a class="btn" data-btn href="https://wa.me/5513981309492?text=Oi%2C%20Patricia%20Doces%21%20Vim%20pelo%20site%20e%20quero%20pedir%20caixas%20de%20docinhos.%20Quais%20as%20op%C3%A7%C3%B5es%20e%20os%20valores%3F" target="_blank" rel="noopener">Pedir docinhos</a></div></article>
+ </div></div></section>
+
+<section class="casa"><div class="wrap"><div class="grid">
+ <div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Patricia Doces com o letreiro dourado e a faixa de delivery" loading="lazy" width="1000" height="1333"></div></div>
+ <div><span class="rot ou">A casa</span><h2>Patricia Doces</h2>
+ <p>Uma doceria de bairro na Nova Mirim, em Praia Grande. Letreiro dourado na frente e, na porta, a faixa de delivery.</p>
+ <p>São 745 avaliações no Google, e quem escreve fala de bolos de encomenda, salgados fresquinhos e atendimento com carinho.</p>
+ <p class="end">Av. Ubirajara Keutenedjian, 641 · Nova Mirim</p>
+ <a class="btn o" data-btn href="https://wa.me/5513981309492?text=Oi%2C%20Patricia%20Doces%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Falar com a Patricia</a></div>
+</div></div></section>
+
+<section class="gal"><div class="wrap"><span class="rot ou">Galeria</span><h2>De perto</h2>
+ <div class="gr">
+  <div><img src="img/g1.jpg" alt="Guirlanda de Natal vista de cima" loading="lazy" width="1000" height="1000"></div>
+  <div><img src="img/g2.jpg" alt="Nozes e passas sobre o bolo branco" loading="lazy" width="800" height="800"></div>
+  <div><img src="img/g3.jpg" alt="Calda de caramelo do pudim" loading="lazy" width="800" height="800"></div>
+  <div><img src="img/g4.jpg" alt="Traços brancos na torta de chocolate" loading="lazy" width="800" height="800"></div>
+  <div><img src="img/g5.jpg" alt="Docinhos em caixas" loading="lazy" width="800" height="800"></div>
+ </div></div></section>
+
+<section class="dep"><div class="wrap"><span class="rot vi">Clientes</span><h2>Quem deu 5 estrelas</h2>
+ <div class="lista">
+  <blockquote><p class="est" aria-label="5 estrelas">★★★★★</p><p>Os doces e salgados são muito saborosos! Provamos a torta de palmito com requeijão e a torta de limão. Ambos estavam deliciosos e as fatias são bem grandinhas. O atendimento também é muito bom!</p><cite>Silvana V., no Google</cite></blockquote>
+  <blockquote><p class="est" aria-label="5 estrelas">★★★★★</p><p>Excelente. Comprei bolo de leite ninho com morango, salgados e brigadeiro. Tudo estava ótimo. Minha família sempre encomenda na Patrícia e eu recomendo.</p><cite>Denise, no Google</cite></blockquote>
+  <blockquote><p class="est" aria-label="5 estrelas">★★★★★</p><p>Os bolos da Patrícia doces são deliciosos, todos bolos que faço a encomenda vem do jeito que peço e muito saboroso.</p><cite>Angela G., no Google</cite></blockquote>
+  <blockquote><p class="est" aria-label="5 estrelas">★★★★★</p><p>Fiz o pedido de um dia para o outro e todas as expectativas foram superadas. Atendimento muito rápido. Tudo simplesmente delicioso e muito capricho!</p><cite>Sandra C., no Google</cite></blockquote>
+  <blockquote><p class="est" aria-label="5 estrelas">★★★★★</p><p>Muito bom os bolos e os salgados, tudo bem fresquinho e deliciosos.</p><cite>Caren M., no Google</cite></blockquote>
+ </div></div></section>
+
+<section class="ped" id="pedido"><div class="wrap"><span class="rot" style="color:var(--vd)">Monte o pedido</span><h2>O que vai para a sua mesa?</h2>
+ <p>Marque o que quer e a mensagem se escreve sozinha.</p>
+ <form data-pedido="5513981309492" data-oi="Oi, Patricia Doces! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais as opções e os valores?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="a guirlanda doce de Natal">Guirlanda doce de Natal</label>
+   <label><input type="checkbox" value="bolo branco com nozes">Bolo branco com nozes</label>
+   <label><input type="checkbox" value="pudim com caramelo">Pudim com caramelo</label>
+   <label><input type="checkbox" value="torta de chocolate">Torta de chocolate</label>
+   <label><input type="checkbox" value="caixas de docinhos">Caixas de docinhos</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Patricia Doces! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5513981309492" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form></div></section>
+
+<section class="duv"><div class="wrap"><span class="rot vi">Dúvidas</span><h2>Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque os doces no formulário acima e toque em enviar: a conversa abre no WhatsApp com a mensagem pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, de acordo com o tamanho e a quantidade que você quer.</p></details>
+ <details><summary>Tem delivery?</summary><p>A fachada anuncia delivery. Pergunte no WhatsApp para saber se chega ao seu endereço.</p></details>
+ <details><summary>Qual o horário?</summary><p>De segunda a sábado, das 9h30 às 21h, e domingo, das 11h às 17h.</p></details>
+ <details><summary>Dá para ir até a loja?</summary><p>Dá sim: Av. Ubirajara Keutenedjian, 641, Nova Mirim, Praia Grande.</p></details>
+ <details><summary>Faz encomenda de bolo?</summary><p>Clientes contam nas avaliações que encomendam bolos aí. Pergunte no WhatsApp pelo seu.</p></details>
+</div></section>
+
+<section class="hor"><div class="wrap"><div class="grid">
+ <div><span class="rot ou">Horário e endereço</span><h2>Venha buscar o seu</h2>
+  <p class="end">Av. Ubirajara Keutenedjian, 641<br>Nova Mirim · Praia Grande, SP<br>WhatsApp (13) 98130-9492</p>
+  <a class="btn o" data-btn href="https://wa.me/5513981309492?text=Oi%2C%20Patricia%20Doces%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+ <table>
+  <tr><td>Segunda a sábado</td><td>9h30 às 21h</td></tr>
+  <tr><td>Domingo</td><td>11h às 17h</td></tr>
+ </table>
+</div></div></section>
+<footer class="rod"><a class="logo" href="#">Patricia Doces</a>Doceria · Nova Mirim, Praia Grande</footer>
+<a class="btn fixo" id="fixo" data-btn href="https://wa.me/5513981309492?text=Oi%2C%20Patricia%20Doces%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',function(){document.getElementById('fixo').classList.toggle('on',scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
